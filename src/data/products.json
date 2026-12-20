@@ -1,0 +1,683 @@
+[
+  {
+    "id": "prod-01",
+    "slug": "selendang-tenun-ikat-timor",
+    "storeId": "store-tenun-ntt",
+    "name": "Selendang Tenun Ikat Timor Pewarna Alam",
+    "category": "tenun-tekstil",
+    "price": 245000,
+    "originalPrice": 290000,
+    "rating": 4.9,
+    "reviewCount": 86,
+    "soldCount": 214,
+    "stock": 18,
+    "weightGram": 320,
+    "image": "/images/prod-tenun-selendang.svg",
+    "summary": "Selendang tenun tangan motif Buna dengan pewarna akar mengkudu & kunyit.",
+    "description": "Ditenun selama 12 hari kerja menggunakan alat tenun bukan mesin (ATBM) oleh pengrajin Kupang. Serat kapas pintal tangan terasa sejuk, memiliki tekstur khas, dan cocok digunakan sebagai pelengkap busana formal maupun dekorasi interior.",
+    "specs": {
+      "Ukuran": "200 cm x 45 cm",
+      "Bahan": "100% Kapas Pintal Tangan",
+      "Pewarna": "Akar mengkudu, nila & kunyit",
+      "Teknik": "Tenun Ikat ATBM"
+    },
+    "variants": [
+      {
+        "id": "v-merah-mengkudu",
+        "label": "Merah Mengkudu",
+        "priceDelta": 0,
+        "stock": 10
+      },
+      {
+        "id": "v-indigo-nila",
+        "label": "Indigo Nila",
+        "priceDelta": 15000,
+        "stock": 8
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r-101",
+        "author": "Dina P.",
+        "city": "Jakarta Selatan",
+        "rating": 5,
+        "date": "2026-10-14",
+        "comment": "Warna terakotanya sangat hidup dan tenunannya rapi. Packing aman dan wangi alami."
+      },
+      {
+        "id": "r-102",
+        "author": "Raka W.",
+        "city": "Bandung",
+        "rating": 5,
+        "date": "2026-09-29",
+        "comment": "Beli untuk hadiah ibu, beliau langsung suka motif Buna khas Timor-nya."
+      }
+    ],
+    "featured": true,
+    "createdAt": "2026-08-12"
+  },
+  {
+    "id": "prod-02",
+    "slug": "table-runner-tenun-sumba",
+    "storeId": "store-tenun-ntt",
+    "name": "Table Runner Tenun Sumba Motif Geometris",
+    "category": "tenun-tekstil",
+    "price": 315000,
+    "rating": 4.9,
+    "reviewCount": 42,
+    "soldCount": 128,
+    "stock": 11,
+    "weightGram": 450,
+    "image": "/images/prod-tenun-table-runner.svg",
+    "summary": "Alas meja panjang tenun etnik bernuansa hangat untuk ruang makan modern.",
+    "description": "Hadirkan aksen Nusantara yang bersahaja pada meja makan atau konsol tamu Anda. Tepian kain dilengkapi rumbai pilin tangan yang kuat dan tidak mudah terurai.",
+    "specs": {
+      "Ukuran": "180 cm x 35 cm",
+      "Bahan": "Kapas tebal & benang katun",
+      "Motif": "Geometris Sumba Timur",
+      "Perawatan": "Cuci tangan dengan air dingin"
+    },
+    "variants": [
+      {
+        "id": "v-soga-emas",
+        "label": "Soga & Emas",
+        "priceDelta": 0,
+        "stock": 6
+      },
+      {
+        "id": "v-hitam-krem",
+        "label": "Arang & Krem",
+        "priceDelta": 0,
+        "stock": 5
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r-103",
+        "author": "Nadia K.",
+        "city": "Surabaya",
+        "rating": 5,
+        "date": "2026-10-08",
+        "comment": "Kainnya tebal dan jatuh rapi di meja kayu jati. Pengiriman cepat."
+      }
+    ],
+    "createdAt": "2026-09-04"
+  },
+  {
+    "id": "prod-03",
+    "slug": "syal-tenun-pewarna-alam-emerald",
+    "storeId": "store-tenun-ntt",
+    "name": "Syal Tenun Pewarna Alam Serat Lembut",
+    "category": "tenun-tekstil",
+    "price": 175000,
+    "rating": 4.8,
+    "reviewCount": 37,
+    "soldCount": 156,
+    "stock": 22,
+    "weightGram": 220,
+    "image": "/images/prod-tenun-syal.svg",
+    "summary": "Syal ringan berwarna hijau daun ketapang dan nila untuk pemakaian harian.",
+    "description": "Dirancang lebih tipis dan lembut dibanding kain adat sehingga nyaman dipakai di ruangan ber-AC maupun perjalanan luar ruangan.",
+    "specs": {
+      "Ukuran": "175 cm x 30 cm",
+      "Bahan": "Katun viscose alam",
+      "Pewarna": "Daun ketapang & nila",
+      "Berat": "220 gram"
+    },
+    "variants": [
+      {
+        "id": "v-hijau-ketapang",
+        "label": "Hijau Ketapang",
+        "priceDelta": 0,
+        "stock": 14
+      },
+      {
+        "id": "v-biru-tarum",
+        "label": "Biru Tarum",
+        "priceDelta": 0,
+        "stock": 8
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r-104",
+        "author": "Laras M.",
+        "city": "Yogyakarta",
+        "rating": 5,
+        "date": "2026-10-01",
+        "comment": "Adem di kulit dan warnanya tidak luntur saat pertama dicuci."
+      }
+    ],
+    "createdAt": "2026-09-20"
+  },
+  {
+    "id": "prod-04",
+    "slug": "vas-terakota-kasongan-klasik",
+    "storeId": "store-gerabah-kasongan",
+    "name": "Vas Terakota Kasongan Ukiran Garis",
+    "category": "keramik-dekorasi",
+    "price": 185000,
+    "originalPrice": 220000,
+    "rating": 4.8,
+    "reviewCount": 64,
+    "soldCount": 190,
+    "stock": 15,
+    "weightGram": 1400,
+    "image": "/images/prod-gerabah-vas.svg",
+    "summary": "Vas tanah liat bakar tinggi dengan finishing matte terakota alami.",
+    "description": "Dibentuk dengan tangan di roda putar studio Kasongan lalu dibakar pada suhu 980°C. Cocok untuk rangkaian bunga kering pampas, eucalyptus, atau pajangan sudut ruangan.",
+    "specs": {
+      "Tinggi": "26 cm",
+      "Diameter Mulut": "9 cm",
+      "Bahan": "Tanah liat Kasongan bakar",
+      "Finishing": "Matte natural bertekstur"
+    },
+    "variants": [
+      {
+        "id": "v-terakota-26",
+        "label": "Terakota (26 cm)",
+        "priceDelta": 0,
+        "stock": 9
+      },
+      {
+        "id": "v-terakota-32",
+        "label": "Terakota Tinggi (32 cm)",
+        "priceDelta": 45000,
+        "stock": 6
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r-105",
+        "author": "Budi S.",
+        "city": "Semarang",
+        "rating": 5,
+        "date": "2026-10-11",
+        "comment": "Packing kayu dan bubble wrap sangat tebal. Tiba mulus tanpa retak."
+      }
+    ],
+    "featured": true,
+    "createdAt": "2026-08-25"
+  },
+  {
+    "id": "prod-05",
+    "slug": "set-cangkir-keramik-earthenware",
+    "storeId": "store-gerabah-kasongan",
+    "name": "Set Cangkir & Tatakan Keramik Earthenware",
+    "category": "keramik-dekorasi",
+    "price": 160000,
+    "rating": 4.9,
+    "reviewCount": 51,
+    "soldCount": 243,
+    "stock": 26,
+    "weightGram": 950,
+    "image": "/images/prod-gerabah-cangkir.svg",
+    "summary": "Sepasang cangkir kopi 220 ml berglazur food-grade bernuansa tanah hangat.",
+    "description": "Setiap pasang memiliki sedikit variasi guratan alami khas buatan tangan. Aman digunakan untuk minuman panas, teh rempah, dan kopi manual brew.",
+    "specs": {
+      "Isi Paket": "2 Cangkir + 2 Tatakan",
+      "Kapasitas": "220 ml per cangkir",
+      "Glazur": "Food-grade bebas timbal",
+      "Ketahanan": "Aman untuk microwave"
+    },
+    "variants": [
+      {
+        "id": "v-bata-cokelat",
+        "label": "Bata & Cokelat",
+        "priceDelta": 0,
+        "stock": 14
+      },
+      {
+        "id": "v-krem-pasir",
+        "label": "Krem Pasir",
+        "priceDelta": 10000,
+        "stock": 12
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r-106",
+        "author": "Fajar R.",
+        "city": "Jakarta Barat",
+        "rating": 5,
+        "date": "2026-10-03",
+        "comment": "Nyaman digenggam, menahan panas kopi lebih lama dari mug biasa."
+      }
+    ],
+    "createdAt": "2026-09-12"
+  },
+  {
+    "id": "prod-06",
+    "slug": "kopi-arabika-gayo-natural-250g",
+    "storeId": "store-kopi-gayo",
+    "name": "Kopi Arabika Gayo Natural Process 250g",
+    "category": "kuliner-kopi",
+    "price": 98000,
+    "originalPrice": 115000,
+    "rating": 4.9,
+    "reviewCount": 218,
+    "soldCount": 842,
+    "stock": 64,
+    "weightGram": 280,
+    "image": "/images/prod-kopi-arabika.svg",
+    "summary": "Single-origin Takengon 1.500 mdpl, tasting notes cokelat gelap & beri.",
+    "description": "Dipanen petik merah dari kebun mitra di sekitar Danau Laut Tawar lalu dijemur alami selama 21 hari. Dipanggang setiap pekan agar kesegaran aroma selalu maksimal saat tiba di rumah Anda.",
+    "specs": {
+      "Asal Kebun": "Takengon, Aceh Tengah",
+      "Ketinggian": "1.450 - 1.550 mdpl",
+      "Profil Sangrai": "Medium Roast",
+      "Tasting Notes": "Dark chocolate, caramel, wild berry"
+    },
+    "variants": [
+      {
+        "id": "v-biji-utuh",
+        "label": "Biji Utuh (Whole Bean)",
+        "priceDelta": 0,
+        "stock": 28
+      },
+      {
+        "id": "v-giling-v60",
+        "label": "Giling Sedang (V60/Pour Over)",
+        "priceDelta": 0,
+        "stock": 20
+      },
+      {
+        "id": "v-giling-halus",
+        "label": "Giling Halus (Tubruk/Espresso)",
+        "priceDelta": 0,
+        "stock": 16
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r-107",
+        "author": "Hendra T.",
+        "city": "Medan",
+        "rating": 5,
+        "date": "2026-10-16",
+        "comment": "Roast date sangat baru (3 hari sebelum kirim). Aftertaste manis berry-nya jelas!"
+      },
+      {
+        "id": "r-108",
+        "author": "Siti A.",
+        "city": "Depok",
+        "rating": 5,
+        "date": "2026-10-05",
+        "comment": "Langganan ketiga kali, konsisten enak untuk seduh V60 pagi."
+      }
+    ],
+    "featured": true,
+    "createdAt": "2026-07-18"
+  },
+  {
+    "id": "prod-07",
+    "slug": "drip-bag-kopi-gayo-wine-series",
+    "storeId": "store-kopi-gayo",
+    "name": "Drip Bag Kopi Gayo Wine Series (Isi 10)",
+    "category": "kuliner-kopi",
+    "price": 85000,
+    "rating": 4.9,
+    "reviewCount": 145,
+    "soldCount": 530,
+    "stock": 48,
+    "weightGram": 200,
+    "image": "/images/prod-kopi-drip.svg",
+    "summary": "Praktis seduh di kantor atau saat bepergian tanpa alat kopi tambahan.",
+    "description": "Sepuluh sachet drip bag individual berisi 12 gram bubuk arabika Gayo fermentasi wine. Cukup robek, kaitkan di bibir cangkir, dan tuang air panas 90°C.",
+    "specs": {
+      "Isi Box": "10 Sachet @ 12g",
+      "Proses": "Anaerobic Wine Process",
+      "Kemasan": "Nitrogen-flushed foil",
+      "Masa Simpan": "12 bulan"
+    },
+    "variants": [
+      {
+        "id": "v-box-10",
+        "label": "Box Isi 10 Sachet",
+        "priceDelta": 0,
+        "stock": 30
+      },
+      {
+        "id": "v-bundle-20",
+        "label": "Hemat 2 Box (20 Sachet)",
+        "priceDelta": 75000,
+        "stock": 18
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r-109",
+        "author": "Rini N.",
+        "city": "Tangerang",
+        "rating": 5,
+        "date": "2026-10-12",
+        "comment": "Aromanya harum sekali begitu dibuka. Praktis buat dibawa dinas."
+      }
+    ],
+    "createdAt": "2026-08-30"
+  },
+  {
+    "id": "prod-08",
+    "slug": "tas-ata-bulat-lombok-klasik",
+    "storeId": "store-anyaman-lombok",
+    "name": "Tas Ata Bulat Lombok Tali Kulit Nabati",
+    "category": "kriya-anyaman",
+    "price": 235000,
+    "rating": 4.8,
+    "reviewCount": 73,
+    "soldCount": 318,
+    "stock": 19,
+    "weightGram": 380,
+    "image": "/images/prod-anyaman-tas.svg",
+    "summary": "Tas selempang bundar anyaman tumbuhan ata dengan furing batik lokal.",
+    "description": "Diasap secara tradisional selama dua hari menggunakan sabut kelapa untuk menghasilkan warna madu keemasan yang tahan lama dan aroma alami yang unik.",
+    "specs": {
+      "Diameter": "20 cm",
+      "Tebal": "7 cm",
+      "Material": "Anyaman ata & tali kulit sapi",
+      "Lapisan Dalam": "Kain batik katun acak"
+    },
+    "variants": [
+      {
+        "id": "v-natural-20",
+        "label": "Natural Madu (20 cm)",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "v-cokelat-22",
+        "label": "Cokelat Asap (22 cm)",
+        "priceDelta": 25000,
+        "stock": 7
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r-110",
+        "author": "Amelia H.",
+        "city": "Denpasar",
+        "rating": 5,
+        "date": "2026-10-09",
+        "comment": "Anyaman sangat rapat dan kuat. Muat ponsel, dompet lipat, dan kacamata."
+      }
+    ],
+    "featured": true,
+    "createdAt": "2026-08-19"
+  },
+  {
+    "id": "prod-09",
+    "slug": "keranjang-rotan-serbaguna-natural",
+    "storeId": "store-anyaman-lombok",
+    "name": "Keranjang Rotan Serbaguna Pegangan Ganda",
+    "category": "kriya-anyaman",
+    "price": 148000,
+    "rating": 4.7,
+    "reviewCount": 49,
+    "soldCount": 176,
+    "stock": 21,
+    "weightGram": 650,
+    "image": "/images/prod-anyaman-keranjang.svg",
+    "summary": "Wadah penyimpanan rotan kokoh untuk selimut, mainan, atau pot tanaman.",
+    "description": "Rangka rotan pilin berdiameter 6 mm menjaga bentuk keranjang tetap tegak meski menampung beban hingga 6 kg. Finishing ramah lingkungan bebas bau kimia.",
+    "specs": {
+      "Ukuran": "34 cm x 28 cm",
+      "Bahan": "Rotan kupas alami",
+      "Kapasitas Beban": "Hingga 6 kg",
+      "Asal Pengrajin": "Lombok Tengah"
+    },
+    "variants": [
+      {
+        "id": "v-size-m",
+        "label": "Ukuran M (34 cm)",
+        "priceDelta": 0,
+        "stock": 13
+      },
+      {
+        "id": "v-size-l",
+        "label": "Ukuran L (40 cm)",
+        "priceDelta": 42000,
+        "stock": 8
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r-111",
+        "author": "Gilang P.",
+        "city": "Bekasi",
+        "rating": 5,
+        "date": "2026-09-24",
+        "comment": "Bagus buat cover pot monstera di ruang tamu. Kokoh dan rapi."
+      }
+    ],
+    "createdAt": "2026-09-10"
+  },
+  {
+    "id": "prod-10",
+    "slug": "set-placemat-pandan-anyam-4pcs",
+    "storeId": "store-anyaman-lombok",
+    "name": "Set Placemat Pandan Anyam Bulat (4 Pcs)",
+    "category": "kriya-anyaman",
+    "price": 119000,
+    "rating": 4.8,
+    "reviewCount": 58,
+    "soldCount": 205,
+    "stock": 30,
+    "weightGram": 500,
+    "image": "/images/prod-anyaman-placemat.svg",
+    "summary": "Tatakan piring anyaman daun pandan kering berdiameter 35 cm.",
+    "description": "Melindungi permukaan meja dari panas piring sekaligus mempercantik penataan meja makan sehari-hari maupun sesi foto produk kuliner.",
+    "specs": {
+      "Isi Paket": "4 lembar placemat",
+      "Diameter": "35 cm",
+      "Bahan": "Daun pandan laut kering",
+      "Perawatan": "Lap lembab & jemur angin"
+    },
+    "variants": [
+      {
+        "id": "v-natural-4",
+        "label": "Natural (4 Pcs)",
+        "priceDelta": 0,
+        "stock": 20
+      },
+      {
+        "id": "v-list-hitam",
+        "label": "Lis Hitam (4 Pcs)",
+        "priceDelta": 12000,
+        "stock": 10
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r-112",
+        "author": "Putri D.",
+        "city": "Malang",
+        "rating": 5,
+        "date": "2026-10-02",
+        "comment": "Simpel, rapi, dan meja makan langsung terlihat estetik."
+      }
+    ],
+    "createdAt": "2026-09-25"
+  },
+  {
+    "id": "prod-11",
+    "slug": "kemeja-batik-tulis-parang-modern",
+    "storeId": "store-batik-laweyan",
+    "name": "Kemeja Batik Tulis Parang Modern Katun Primisima",
+    "category": "fashion-batik",
+    "price": 389000,
+    "originalPrice": 445000,
+    "rating": 4.9,
+    "reviewCount": 134,
+    "soldCount": 362,
+    "stock": 16,
+    "weightGram": 340,
+    "image": "/images/prod-batik-kemeja.svg",
+    "summary": "Potongan slim-regular rapi dengan motif parang sogan bernuansa indigo.",
+    "description": "Menggunakan katun primisima halus yang menyerap keringat dengan furing katun tipis. Jahitan saku dan sambungan motif depan dibuat simetris oleh penjahit rumah batik Laweyan.",
+    "specs": {
+      "Material": "Katun Primisima + Furing",
+      "Teknik": "Batik Tulis Kombinasi Cap",
+      "Potongan": "Regular Fit",
+      "Asal": "Laweyan, Surakarta"
+    },
+    "variants": [
+      { "id": "v-size-m", "label": "Size M", "priceDelta": 0, "stock": 5 },
+      { "id": "v-size-l", "label": "Size L", "priceDelta": 0, "stock": 6 },
+      { "id": "v-size-xl", "label": "Size XL", "priceDelta": 15000, "stock": 5 }
+    ],
+    "reviews": [
+      {
+        "id": "r-113",
+        "author": "Dimas W.",
+        "city": "Jakarta Pusat",
+        "rating": 5,
+        "date": "2026-10-15",
+        "comment": "Sambungan motif di bagian kancing pas sekali. Bahannya adem dipakai meeting seharian."
+      }
+    ],
+    "featured": true,
+    "createdAt": "2026-08-08"
+  },
+  {
+    "id": "prod-12",
+    "slug": "kain-batik-cap-sogan-premium",
+    "storeId": "store-batik-laweyan",
+    "name": "Kain Batik Cap Sogan Premium 2,25 Meter",
+    "category": "fashion-batik",
+    "price": 265000,
+    "rating": 4.9,
+    "reviewCount": 89,
+    "soldCount": 274,
+    "stock": 24,
+    "weightGram": 300,
+    "image": "/images/prod-batik-kain.svg",
+    "summary": "Kain panjang siap jahit untuk kemeja, kebaya, maupun outer etnik.",
+    "description": "Diproduksi menggunakan canting cap tembaga buatan pengrajin Solo. Warna sogan klasik dipadukan aksen indigo lembut sehingga elegan dipakai lintas generasi.",
+    "specs": {
+      "Ukuran": "225 cm x 115 cm",
+      "Material": "Katun Primisima Mori",
+      "Proses": "Cap Tembaga Manual",
+      "Kemasan": "Hardbox hadiah batik"
+    },
+    "variants": [
+      {
+        "id": "v-indigo-sogan",
+        "label": "Indigo Sogan",
+        "priceDelta": 0,
+        "stock": 14
+      },
+      {
+        "id": "v-klasik-cokelat",
+        "label": "Sogan Cokelat Klasik",
+        "priceDelta": 0,
+        "stock": 10
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r-114",
+        "author": "Maya S.",
+        "city": "Bogor",
+        "rating": 5,
+        "date": "2026-09-28",
+        "comment": "Cocok sekali buat seragam keluarga. Kainnya lembut dan warna tajam."
+      }
+    ],
+    "createdAt": "2026-09-14"
+  },
+  {
+    "id": "prod-13",
+    "slug": "cengkeh-kering-maluku-organik-150g",
+    "storeId": "store-rempah-maluku",
+    "name": "Cengkeh Kering Maluku Organik 150g",
+    "category": "rempah-herbal",
+    "price": 68000,
+    "rating": 4.8,
+    "reviewCount": 62,
+    "soldCount": 310,
+    "stock": 55,
+    "weightGram": 210,
+    "image": "/images/prod-rempah-cengkeh.svg",
+    "summary": "Cengkeh utuh kadar minyak atsiri tinggi langsung dari kebun Ambon.",
+    "description": "Dipetik sebelum mekar penuh dan dikeringkan alami dengan sinar matahari pesisir Maluku. Aromanya kuat, bersih tanpa campuran gagang, ideal untuk seduhan herbal maupun masakan nusantara.",
+    "specs": {
+      "Berat Bersih": "150 gram",
+      "Bentuk": "Bunga cengkeh utuh grade A",
+      "Asal Kebun": "Leihitu, Ambon",
+      "Kemasan": "Stoples kaca segel rapat"
+    },
+    "variants": [
+      {
+        "id": "v-jar-150g",
+        "label": "Stoples 150g",
+        "priceDelta": 0,
+        "stock": 35
+      },
+      {
+        "id": "v-pouch-300g",
+        "label": "Refill Pouch 300g",
+        "priceDelta": 52000,
+        "stock": 20
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r-115",
+        "author": "Ratna L.",
+        "city": "Makassar",
+        "rating": 5,
+        "date": "2026-10-10",
+        "comment": "Aromanya jauh lebih harum dari cengkeh pasar biasa. Sangat segar!"
+      }
+    ],
+    "featured": true,
+    "createdAt": "2026-08-22"
+  },
+  {
+    "id": "prod-14",
+    "slug": "biji-pala-dan-fuli-banda-pilihan",
+    "storeId": "store-rempah-maluku",
+    "name": "Paket Biji Pala & Fuli Banda Pilihan 200g",
+    "category": "rempah-herbal",
+    "price": 92000,
+    "rating": 4.7,
+    "reviewCount": 44,
+    "soldCount": 188,
+    "stock": 40,
+    "weightGram": 250,
+    "image": "/images/prod-rempah-pala.svg",
+    "summary": "Perpaduan biji pala utuh dan bunga fuli merah kering untuk bumbu premium.",
+    "description": "Pala Banda dikenal sebagai salah satu yang paling harum di dunia. Paket ini mencakup biji pala keras utuh dan helaian fuli kering untuk sup, semur, wedang, hingga olahan kue.",
+    "specs": {
+      "Isi Paket": "150g Biji Pala + 50g Fuli",
+      "Kadar Air": "< 10%",
+      "Asal": "Kepulauan Banda, Maluku",
+      "Sertifikasi": "Organik Petani Mitra"
+    },
+    "variants": [
+      {
+        "id": "v-kombo-200g",
+        "label": "Kombo Pala + Fuli (200g)",
+        "priceDelta": 0,
+        "stock": 25
+      },
+      {
+        "id": "v-pala-only-250g",
+        "label": "Khusus Biji Pala (250g)",
+        "priceDelta": -8000,
+        "stock": 15
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r-116",
+        "author": "Yusuf A.",
+        "city": "Balikpapan",
+        "rating": 5,
+        "date": "2026-10-06",
+        "comment": "Fulinya masih utuh dan berwarna merah cerah. Mantap buat bumbu rendang dan sop."
+      }
+    ],
+    "createdAt": "2026-09-18"
+  }
+]

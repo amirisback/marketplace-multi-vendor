@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 
-test.describe("Next.js App Browser E2E", () => {
-  test("homepage renders main heading, demo link, and health endpoint", async ({
+test.describe("PasarKarya Nusantara Browser E2E", () => {
+  test("homepage renders marketplace heading, vendor links, and health endpoint", async ({
     page,
     request,
   }) => {
@@ -12,7 +12,9 @@ test.describe("Next.js App Browser E2E", () => {
 
     await page.goto("/");
     await expect(page.locator("h1")).toBeVisible();
-    await expect(page.getByRole("link", { name: "Demo Page" })).toBeVisible();
+    await expect(page.locator('a[href="/produk"]').first()).toBeVisible();
+    await expect(page.locator('a[href="/toko"]').first()).toBeVisible();
+    await expect(page.locator('a[href="/seller"]').first()).toBeVisible();
   });
 
   test("404 fallback page renders cleanly for unknown routes", async ({
@@ -24,17 +26,19 @@ test.describe("Next.js App Browser E2E", () => {
     await expect(page.locator('a[href="/"]')).toBeVisible();
   });
 
-  test("demo encryption page obfuscates ID via Server Actions", async ({
+  test("catalog, storefront, cart, and seller center routes render", async ({
     page,
   }) => {
-    await page.goto("/demo-encryption");
+    await page.goto("/produk");
     await expect(page.locator("h1")).toBeVisible();
 
-    const sqidsInput = page.getByPlaceholder(/12345/);
-    await sqidsInput.fill("12345");
-    await page
-      .getByRole("button", { name: /Samarkan ID|Obfuscate ID/i })
-      .click();
-    await expect(page.getByText("Encoded")).toBeVisible();
+    await page.goto("/toko/tenun-sari-ntt");
+    await expect(page.locator("h1")).toBeVisible();
+
+    await page.goto("/keranjang");
+    await expect(page.locator("h1")).toBeVisible();
+
+    await page.goto("/seller");
+    await expect(page.locator("h1")).toBeVisible();
   });
 });

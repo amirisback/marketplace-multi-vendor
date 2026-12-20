@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Amir App",
+    "appName": "PasarKarya Nusantara",
     "loading": "Loading...",
     "error": "An error occurred",
     "retry": "Retry",
@@ -22,7 +22,12 @@
     "about": "About",
     "contact": "Contact",
     "menu": "Menu",
-    "language": "Language"
+    "language": "Language",
+    "products": "Products",
+    "stores": "Stores",
+    "cart": "Cart",
+    "sellerCenter": "Seller Center",
+    "searchPlaceholder": "Search tenun, gayo coffee, pottery, or store name..."
   },
   "theme": {
     "label": "Theme",
@@ -31,28 +36,59 @@
     "system": "System"
   },
   "home": {
-    "title": "Welcome",
-    "subtitle": "To get started, edit the page.tsx file.",
-    "description": "Looking for a starting point or more instructions? Head over to",
+    "title": "Indonesian Craft & MSME Multi-Vendor Marketplace",
+    "subtitle": "Shop directly from verified local stores in one unified, escrow-protected checkout.",
+    "description": "Discover authentic goods from artisans and producers across Indonesia. Every transaction runs through centralized escrow with a transparent 6% platform commission.",
     "templates": "Templates",
     "learning": "Learning Center",
     "deployNow": "Deploy Now",
-    "documentation": "Documentation"
+    "documentation": "Documentation",
+    "eyebrow": "Verified Multi-Vendor Marketplace",
+    "ctaExplore": "Explore Products",
+    "ctaOpenStore": "Open Store Free",
+    "statStores": "Verified Stores",
+    "statProducts": "Local Goods",
+    "statCities": "Artisan Cities",
+    "statCommission": "Transparent Fee",
+    "categoriesTitle": "Featured Nusantara Categories",
+    "categoriesSubtitle": "Curated regional crafts connected directly to each artisan storefront.",
+    "storesTitle": "Featured Verified Stores",
+    "storesSubtitle": "Each vendor runs its own storefront, courier options, and independent reviews.",
+    "viewAllStores": "View All Stores",
+    "productsTitle": "Best-Sellers Across Vendors",
+    "productsSubtitle": "Mix items from multiple stores in one cart and pay just once.",
+    "viewAllProducts": "View All Products",
+    "escrowTitle": "One Centralized Payment, Multiple Stores at Once",
+    "escrowSubtitle": "Buyer funds are held safely in platform escrow until every parcel from each vendor arrives.",
+    "escrowStep1Title": "Shop Across Stores",
+    "escrowStep1Desc": "Your cart automatically groups items by store and per-store courier selection.",
+    "escrowStep2Title": "Pay Once (Escrow)",
+    "escrowStep2Desc": "Unified checkout via QRIS, Virtual Account, or E-Wallet without repeated transfers.",
+    "escrowStep3Title": "Transparent Settlement",
+    "escrowStep3Desc": "Platform deducts a flat 6% commission; 94% settles directly to the seller balance.",
+    "sellerBannerEyebrow": "For Artisans & MSMEs",
+    "sellerBannerTitle": "Ready to Reach Buyers Across Indonesia?",
+    "sellerBannerDesc": "Launch a free storefront on PasarKarya Nusantara, manage incoming orders, and track commission deductions and net payouts in Seller Center.",
+    "sellerBannerCta": "Open Seller Center"
   },
   "metadata": {
-    "title": "Amir App",
-    "description": "Amir App — Progressive Web Application"
+    "title": "PasarKarya Nusantara — Multi-Vendor MSME Marketplace",
+    "description": "Multi-vendor marketplace ecosystem for Indonesian MSMEs and local crafts. Multi-store cart, centralized escrow checkout, and transparent seller commissions."
   },
   "error": {
     "notFound": "Page not found",
-    "notFoundDescription": "Sorry, the page you are looking for does not exist.",
+    "notFoundDescription": "Sorry, the page or product you are looking for is not available on PasarKarya Nusantara.",
     "serverError": "Server Error",
     "serverErrorDescription": "A server error occurred. Please try again later.",
     "goHome": "Go to Homepage"
   },
   "footer": {
-    "copyright": "© {year} Amir App. All rights reserved.",
-    "madeWith": "Made with"
+    "copyright": "© {year} PasarKarya Nusantara. Indonesian Multi-Vendor MSME Ecosystem.",
+    "madeWith": "Made with",
+    "buyerTitle": "For Buyers",
+    "sellerTitle": "For Sellers",
+    "ecosystemTitle": "Escrow Protection",
+    "escrowNote": "Every payment is processed centrally (escrow simulation) and settled to each store after a transparent 6% platform commission."
   },
   "demo": {
     "title": "ID Encryption & Obfuscation",
@@ -74,5 +110,28 @@
     "errorInvalidNumber": "Please enter a valid positive number.",
     "errorEmptyText": "Text cannot be empty.",
     "success": "Success!"
+  },
+  "marketplace": {
+    "verifiedStore": "Verified Store",
+    "addToCart": "Add to Cart",
+    "addedToCart": "Added to Cart",
+    "viewStore": "Visit Store",
+    "sold": "sold",
+    "stock": "Stock",
+    "commissionRateLabel": "Platform Commission",
+    "netSellerLabel": "Net Seller Payout",
+    "grossSalesLabel": "Gross Sales",
+    "escrowFeeLabel": "Escrow Service Fee",
+    "singlePaymentTitle": "Centralized Payment (1x Pay)",
+    "catalogTitle": "Explore Nusantara Goods",
+    "catalogSubtitle": "Browse across vendors, filter by category, store city, price, or rating.",
+    "storesPageTitle": "Store & Artisan Directory",
+    "storesPageSubtitle": "Explore all verified local MSME storefronts with their location, specialty, and rating.",
+    "cartPageTitle": "Multi-Store Cart",
+    "cartPageSubtitle": "Items are grouped automatically by store with per-store courier options before unified checkout.",
+    "checkoutPageTitle": "Centralized Escrow Checkout",
+    "checkoutPageSubtitle": "Pay all items from multiple stores in one single escrow-protected transaction.",
+    "sellerPageTitle": "Seller Center",
+    "sellerPageSubtitle": "Track gross sales, 6% platform commission, incoming orders, and add new products straight to your storefront."
   }
 }

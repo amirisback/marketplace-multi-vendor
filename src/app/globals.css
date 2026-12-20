@@ -3,48 +3,62 @@
 @variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #09090b;
+  --background: #f9fafb;
+  --foreground: #0f1f1a;
   --card: #ffffff;
-  --card-foreground: #09090b;
+  --card-foreground: #0f1f1a;
   --popover: #ffffff;
-  --popover-foreground: #09090b;
-  --primary: #18181b;
-  --primary-foreground: #fafafa;
-  --secondary: #f4f4f5;
-  --secondary-foreground: #18181b;
-  --muted: #f4f4f5;
-  --muted-foreground: #71717a;
-  --accent: #f4f4f5;
-  --accent-foreground: #18181b;
-  --destructive: #ef4444;
-  --destructive-foreground: #fafafa;
-  --border: #e4e4e7;
-  --input: #e4e4e7;
-  --ring: #18181b;
-  --radius: 0.5rem;
+  --popover-foreground: #0f1f1a;
+  --primary: #047857;
+  --primary-foreground: #ffffff;
+  --primary-soft: #ecfdf5;
+  --secondary: #f1f5f3;
+  --secondary-foreground: #0f1f1a;
+  --muted: #eef2f0;
+  --muted-foreground: #52635d;
+  --accent: #ecfdf5;
+  --accent-foreground: #065f46;
+  --terracotta: #c2410c;
+  --terracotta-foreground: #ffffff;
+  --terracotta-soft: #fff7ed;
+  --seller: #4338ca;
+  --seller-foreground: #ffffff;
+  --seller-soft: #eef2ff;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #dfe7e3;
+  --input: #d2ddd8;
+  --ring: #047857;
+  --radius: 0.75rem;
 }
 
 .dark {
-  --background: #09090b;
-  --foreground: #fafafa;
-  --card: #09090b;
-  --card-foreground: #fafafa;
-  --popover: #09090b;
-  --popover-foreground: #fafafa;
-  --primary: #fafafa;
-  --primary-foreground: #18181b;
-  --secondary: #27272a;
-  --secondary-foreground: #fafafa;
-  --muted: #27272a;
-  --muted-foreground: #a1a1aa;
-  --accent: #27272a;
-  --accent-foreground: #fafafa;
-  --destructive: #7f1d1d;
-  --destructive-foreground: #fafafa;
-  --border: #27272a;
-  --input: #27272a;
-  --ring: #d4d4d8;
+  --background: #090d0c;
+  --foreground: #ecfdf5;
+  --card: #101715;
+  --card-foreground: #ecfdf5;
+  --popover: #101715;
+  --popover-foreground: #ecfdf5;
+  --primary: #34d399;
+  --primary-foreground: #052e23;
+  --primary-soft: #0c261d;
+  --secondary: #16211d;
+  --secondary-foreground: #ecfdf5;
+  --muted: #16211d;
+  --muted-foreground: #96aca4;
+  --accent: #0f2a21;
+  --accent-foreground: #6ee7b7;
+  --terracotta: #fb923c;
+  --terracotta-foreground: #2b1106;
+  --terracotta-soft: #2a160c;
+  --seller: #818cf8;
+  --seller-foreground: #141236;
+  --seller-soft: #1a1c3b;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #1e2d28;
+  --input: #253630;
+  --ring: #34d399;
 }
 
 @theme inline {
@@ -56,12 +70,19 @@
   --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
+  --color-terracotta: var(--terracotta);
+  --color-terracotta-foreground: var(--terracotta-foreground);
+  --color-terracotta-soft: var(--terracotta-soft);
+  --color-seller: var(--seller);
+  --color-seller-foreground: var(--seller-foreground);
+  --color-seller-soft: var(--seller-soft);
   --color-destructive: var(--destructive);
   --color-destructive-foreground: var(--destructive-foreground);
   --color-border: var(--border);
@@ -75,8 +96,46 @@
   --font-mono: var(--font-geist-mono);
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+@keyframes pk-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: pk-fade-up 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.nusantara-grid {
+  background-image:
+    linear-gradient(
+      to right,
+      color-mix(in srgb, var(--border) 55%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      color-mix(in srgb, var(--border) 55%, transparent) 1px,
+      transparent 1px
+    );
+  background-size: 32px 32px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
 }

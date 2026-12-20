@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-label="Vas Terakota Kasongan">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="480" fill="url(#pbg)"/>
+  <circle cx="300" cy="240" r="158" fill="#c2410c" fill-opacity="0.14"/>
+  <circle cx="300" cy="240" r="118" fill="#c2410c" fill-opacity="0.12"/>
+  <g transform="translate(205,84)">
+    <path d="M55 44 L135 44 L122 92 C176 122 184 226 146 286 L44 286 C6 226 14 122 68 92 Z" fill="#c2410c"/>
+    <ellipse cx="95" cy="44" rx="40" ry="11" fill="#7c2d12"/>
+    <path d="M36 168 Q95 194 154 168" fill="none" stroke="#fed7aa" stroke-width="6"/>
+    <path d="M30 202 Q95 228 160 202" fill="none" stroke="#fde68a" stroke-width="4"/>
+    <path d="M38 236 Q95 260 152 236" fill="none" stroke="#fed7aa" stroke-width="5"/>
+  </g>
+  <ellipse cx="300" cy="390" rx="115" ry="18" fill="#000000" fill-opacity="0.09"/>
+</svg>

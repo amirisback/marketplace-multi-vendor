@@ -13,7 +13,7 @@ export default function GlobalError({
   return (
     <html lang="id" className="h-full antialiased">
       <body className="flex min-h-full flex-col bg-background text-foreground">
-        <title>Kesalahan Aplikasi — Amir App</title>
+        <title>Kesalahan Aplikasi — PasarKarya Nusantara</title>
         <ErrorFallback
           error={error}
           retry={retry}

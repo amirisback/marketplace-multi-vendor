@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ord-seed-001",
+    "orderCode": "PKN-20261018-1042",
+    "buyerName": "Arif Budiman",
+    "buyerCity": "Jakarta Selatan",
+    "paymentMethod": "QRIS Nusantara",
+    "createdAt": "2026-10-18T09:15:00.000Z",
+    "status": "ESCROW_HELD",
+    "grandTotal": 647500,
+    "escrowServiceFee": 2500,
+    "storeOrders": [
+      {
+        "storeId": "store-tenun-ntt",
+        "storeName": "Tenun Sari NTT",
+        "courierName": "JNE Reguler",
+        "shippingFee": 18000,
+        "grossSubtotal": 245000,
+        "commissionRate": 0.06,
+        "commissionFee": 14700,
+        "netSellerAmount": 230300,
+        "status": "ESCROW_HELD",
+        "items": [
+          {
+            "productId": "prod-01",
+            "productName": "Selendang Tenun Ikat Timor Pewarna Alam",
+            "variantLabel": "Merah Mengkudu",
+            "quantity": 1,
+            "unitPrice": 245000,
+            "lineTotal": 245000
+          }
+        ]
+      },
+      {
+        "storeId": "store-kopi-gayo",
+        "storeName": "Kopi Gayo Pusaka",
+        "courierName": "SiCepat BEST",
+        "shippingFee": 26000,
+        "grossSubtotal": 196000,
+        "commissionRate": 0.06,
+        "commissionFee": 11760,
+        "netSellerAmount": 184240,
+        "status": "PACKED",
+        "items": [
+          {
+            "productId": "prod-06",
+            "productName": "Kopi Arabika Gayo Natural Process 250g",
+            "variantLabel": "Biji Utuh (Whole Bean)",
+            "quantity": 2,
+            "unitPrice": 98000,
+            "lineTotal": 196000
+          }
+        ]
+      },
+      {
+        "storeId": "store-gerabah-kasongan",
+        "storeName": "Gerabah Kasongan Studio",
+        "courierName": "JNE Reguler",
+        "shippingFee": 18000,
+        "grossSubtotal": 160000,
+        "commissionRate": 0.06,
+        "commissionFee": 9600,
+        "netSellerAmount": 150400,
+        "status": "SHIPPED",
+        "items": [
+          {
+            "productId": "prod-05",
+            "productName": "Set Cangkir & Tatakan Keramik Earthenware",
+            "variantLabel": "Bata & Cokelat",
+            "quantity": 1,
+            "unitPrice": 160000,
+            "lineTotal": 160000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ord-seed-002",
+    "orderCode": "PKN-20261015-0987",
+    "buyerName": "Rani Kartika",
+    "buyerCity": "Bandung",
+    "paymentMethod": "Virtual Account BCA",
+    "createdAt": "2026-10-15T14:40:00.000Z",
+    "status": "COMPLETED",
+    "grandTotal": 869500,
+    "escrowServiceFee": 2500,
+    "storeOrders": [
+      {
+        "storeId": "store-batik-laweyan",
+        "storeName": "Batik Laweyan Karya",
+        "courierName": "SiCepat BEST",
+        "shippingFee": 26000,
+        "grossSubtotal": 389000,
+        "commissionRate": 0.06,
+        "commissionFee": 23340,
+        "netSellerAmount": 365660,
+        "status": "COMPLETED",
+        "items": [
+          {
+            "productId": "prod-11",
+            "productName": "Kemeja Batik Tulis Parang Modern Katun Primisima",
+            "variantLabel": "Size L",
+            "quantity": 1,
+            "unitPrice": 389000,
+            "lineTotal": 389000
+          }
+        ]
+      },
+      {
+        "storeId": "store-anyaman-lombok",
+        "storeName": "Anyaman Lombok Asri",
+        "courierName": "AnterAja Reguler",
+        "shippingFee": 16500,
+        "grossSubtotal": 354000,
+        "commissionRate": 0.06,
+        "commissionFee": 21240,
+        "netSellerAmount": 332760,
+        "status": "COMPLETED",
+        "items": [
+          {
+            "productId": "prod-08",
+            "productName": "Tas Ata Bulat Lombok Tali Kulit Nabati",
+            "variantLabel": "Natural Madu (20 cm)",
+            "quantity": 1,
+            "unitPrice": 235000,
+            "lineTotal": 235000
+          },
+          {
+            "productId": "prod-10",
+            "productName": "Set Placemat Pandan Anyam Bulat (4 Pcs)",
+            "variantLabel": "Natural (4 Pcs)",
+            "quantity": 1,
+            "unitPrice": 119000,
+            "lineTotal": 119000
+          }
+        ]
+      },
+      {
+        "storeId": "store-rempah-maluku",
+        "storeName": "Rempah Maluku Wangi",
+        "courierName": "Pos Kilat Khusus",
+        "shippingFee": 15000,
+        "grossSubtotal": 68000,
+        "commissionRate": 0.06,
+        "commissionFee": 4080,
+        "netSellerAmount": 63920,
+        "status": "COMPLETED",
+        "items": [
+          {
+            "productId": "prod-13",
+            "productName": "Cengkeh Kering Maluku Organik 150g",
+            "variantLabel": "Stoples 150g",
+            "quantity": 1,
+            "unitPrice": 68000,
+            "lineTotal": 68000
+          }
+        ]
+      }
+    ]
+  }
+]

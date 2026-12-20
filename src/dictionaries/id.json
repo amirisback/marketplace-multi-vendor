@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Amir App",
+    "appName": "PasarKarya Nusantara",
     "loading": "Memuat...",
     "error": "Terjadi kesalahan",
     "retry": "Coba Lagi",
@@ -22,7 +22,12 @@
     "about": "Tentang",
     "contact": "Kontak",
     "menu": "Menu",
-    "language": "Bahasa"
+    "language": "Bahasa",
+    "products": "Produk",
+    "stores": "Toko",
+    "cart": "Keranjang",
+    "sellerCenter": "Seller Center",
+    "searchPlaceholder": "Cari tenun, kopi gayo, gerabah, atau nama toko..."
   },
   "theme": {
     "label": "Tema",
@@ -31,28 +36,59 @@
     "system": "Sistem"
   },
   "home": {
-    "title": "Selamat Datang",
-    "subtitle": "Untuk memulai, edit file page.tsx.",
-    "description": "Mencari titik awal atau instruksi lebih lanjut? Kunjungi",
+    "title": "Pasar Ekosistem UMKM & Kerajinan Nusantara",
+    "subtitle": "Belanja langsung dari puluhan toko lokal terverifikasi dalam satu checkout terpusat yang aman.",
+    "description": "Temukan karya otentik dari pengrajin dan produsen unggulan di seluruh Indonesia. Setiap transaksi dilindungi rekening bersama (escrow) dengan skema komisi transparan 6% untuk pertumbuhan bersama.",
     "templates": "Template",
     "learning": "Pusat Belajar",
     "deployNow": "Deploy Sekarang",
-    "documentation": "Dokumentasi"
+    "documentation": "Dokumentasi",
+    "eyebrow": "Marketplace Multi-Vendor Terverifikasi",
+    "ctaExplore": "Jelajahi Produk",
+    "ctaOpenStore": "Buka Toko Gratis",
+    "statStores": "Toko Terverifikasi",
+    "statProducts": "Karya Lokal",
+    "statCities": "Kota Pengrajin",
+    "statCommission": "Komisi Transparan",
+    "categoriesTitle": "Kategori Unggulan Nusantara",
+    "categoriesSubtitle": "Kurasi karya lintas daerah yang terhubung langsung ke profil toko pengrajin.",
+    "storesTitle": "Toko Unggulan Terverifikasi",
+    "storesSubtitle": "Setiap vendor memiliki etalase sendiri, kurir pilihan, dan ulasan terpisah.",
+    "viewAllStores": "Lihat Semua Toko",
+    "productsTitle": "Produk Terlaris Lintas Penjual",
+    "productsSubtitle": "Campur produk dari berbagai toko dalam satu keranjang dan bayar cukup sekali.",
+    "viewAllProducts": "Lihat Semua Produk",
+    "escrowTitle": "Satu Pembayaran Terpusat, Banyak Toko Sekaligus",
+    "escrowSubtitle": "Dana pembeli ditahan aman oleh escrow platform hingga setiap paket dari masing-masing penjual diterima dengan baik.",
+    "escrowStep1Title": "Pilih Lintas Toko",
+    "escrowStep1Desc": "Keranjang otomatis mengelompokkan barang berdasarkan toko dan pilihan kurir.",
+    "escrowStep2Title": "Bayar 1 Kali (Escrow)",
+    "escrowStep2Desc": "Checkout terpusat lewat QRIS, Virtual Account, atau E-Wallet tanpa transfer berulang.",
+    "escrowStep3Title": "Pencairan Transparan",
+    "escrowStep3Desc": "Platform memotong komisi 6% otomatis, sisanya 94% langsung masuk ke saldo penjual.",
+    "sellerBannerEyebrow": "Khusus Pengrajin & UMKM",
+    "sellerBannerTitle": "Siap Memperluas Pasar ke Seluruh Indonesia?",
+    "sellerBannerDesc": "Buka etalase toko gratis di PasarKarya Nusantara, kelola pesanan masuk, dan pantau potongan komisi serta saldo bersih secara real-time di Seller Center.",
+    "sellerBannerCta": "Masuk Seller Center"
   },
   "metadata": {
-    "title": "Amir App",
-    "description": "Amir App — Aplikasi Web Progressive"
+    "title": "PasarKarya Nusantara — Marketplace Multi-Vendor UMKM Indonesia",
+    "description": "Ekosistem marketplace multi-vendor untuk produk UMKM dan kerajinan lokal Indonesia. Keranjang multi-toko, pembayaran terpusat escrow, dan transparansi komisi penjual."
   },
   "error": {
     "notFound": "Halaman tidak ditemukan",
-    "notFoundDescription": "Maaf, halaman yang Anda cari tidak ada.",
+    "notFoundDescription": "Maaf, halaman atau produk yang Anda cari tidak tersedia di PasarKarya Nusantara.",
     "serverError": "Kesalahan Server",
     "serverErrorDescription": "Terjadi kesalahan pada server. Silakan coba lagi nanti.",
     "goHome": "Kembali ke Beranda"
   },
   "footer": {
-    "copyright": "© {year} Amir App. Semua hak dilindungi.",
-    "madeWith": "Dibuat dengan"
+    "copyright": "© {year} PasarKarya Nusantara. Ekosistem UMKM Multi-Vendor Indonesia.",
+    "madeWith": "Dibuat dengan",
+    "buyerTitle": "Untuk Pembeli",
+    "sellerTitle": "Untuk Penjual",
+    "ecosystemTitle": "Keamanan Escrow",
+    "escrowNote": "Setiap pembayaran dikelola secara terpusat (simulasi escrow) dan dicairkan ke masing-masing toko setelah dikurangi komisi platform 6%."
   },
   "demo": {
     "title": "Enkripsi & Penyamaran ID",
@@ -74,5 +110,28 @@
     "errorInvalidNumber": "Silakan masukkan angka positif yang valid.",
     "errorEmptyText": "Teks tidak boleh kosong.",
     "success": "Sukses!"
+  },
+  "marketplace": {
+    "verifiedStore": "Toko Terverifikasi",
+    "addToCart": "Tambah ke Keranjang",
+    "addedToCart": "Masuk Keranjang",
+    "viewStore": "Kunjungi Toko",
+    "sold": "terjual",
+    "stock": "Stok",
+    "commissionRateLabel": "Komisi Platform",
+    "netSellerLabel": "Saldo Bersih Penjual",
+    "grossSalesLabel": "Penjualan Bruto",
+    "escrowFeeLabel": "Biaya Layanan Escrow",
+    "singlePaymentTitle": "Pembayaran Terpusat (1x Bayar)",
+    "catalogTitle": "Eksplorasi Produk Nusantara",
+    "catalogSubtitle": "Temukan produk lintas toko, filter berdasarkan kategori, lokasi penjual, harga, atau rating.",
+    "storesPageTitle": "Direktori Toko & Pengrajin",
+    "storesPageSubtitle": "Jelajahi seluruh etalase UMKM lokal terverifikasi beserta lokasi, spesialisasi, dan rating mereka.",
+    "cartPageTitle": "Keranjang Multi-Toko",
+    "cartPageSubtitle": "Barang dikelompokkan otomatis per toko dengan pilihan kurir masing-masing sebelum checkout terpusat.",
+    "checkoutPageTitle": "Checkout Pembayaran Terpusat",
+    "checkoutPageSubtitle": "Bayar seluruh pesanan dari berbagai toko cukup 1 kali melalui rekening bersama (escrow simulation).",
+    "sellerPageTitle": "Seller Center",
+    "sellerPageSubtitle": "Pantau penjualan bruto, potongan komisi platform 6%, pesanan masuk, dan tambah produk baru langsung ke etalase toko."
   }
 }

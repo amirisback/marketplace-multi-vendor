@@ -1,0 +1,74 @@
+{
+  "platformName": "PasarKarya Nusantara",
+  "commissionRate": 0.06,
+  "escrowServiceFee": 2500,
+  "settlementDays": 2,
+  "categories": [
+    {
+      "slug": "tenun-tekstil",
+      "name": "Tenun & Tekstil",
+      "description": "Tenun ikat tangan, selendang, dan tekstil pewarna alam",
+      "accent": "#c2410c"
+    },
+    {
+      "slug": "keramik-dekorasi",
+      "name": "Keramik & Dekorasi",
+      "description": "Vas terakota, tableware, dan dekorasi rumah buatan tangan",
+      "accent": "#ea580c"
+    },
+    {
+      "slug": "kuliner-kopi",
+      "name": "Kuliner & Kopi",
+      "description": "Kopi single-origin panggang segar dan olahan daerah",
+      "accent": "#047857"
+    },
+    {
+      "slug": "kriya-anyaman",
+      "name": "Kriya Anyaman",
+      "description": "Tas ata, keranjang rotan, dan perlengkapan rumah alami",
+      "accent": "#b45309"
+    },
+    {
+      "slug": "fashion-batik",
+      "name": "Fashion & Batik",
+      "description": "Kemeja batik tulis, kain cap sogan, dan busana etnik modern",
+      "accent": "#4338ca"
+    },
+    {
+      "slug": "rempah-herbal",
+      "name": "Rempah & Herbal",
+      "description": "Cengkeh, pala, fuli, dan rempah organik Kepulauan Maluku",
+      "accent": "#0f766e"
+    }
+  ],
+  "paymentMethods": [
+    {
+      "id": "qris-nusantara",
+      "name": "QRIS Nusantara",
+      "group": "QRIS",
+      "description": "Scan sekali dari semua aplikasi bank & e-wallet Indonesia",
+      "processingNote": "Verifikasi instan otomatis"
+    },
+    {
+      "id": "va-bca",
+      "name": "Virtual Account BCA",
+      "group": "Virtual Account",
+      "description": "Transfer terverifikasi otomatis ke rekening bersama escrow",
+      "processingNote": "Bebas biaya antar bank"
+    },
+    {
+      "id": "va-mandiri",
+      "name": "Virtual Account Mandiri",
+      "group": "Virtual Account",
+      "description": "Pembayaran terpusat via Livin' by Mandiri atau ATM",
+      "processingNote": "Aktif 24 jam"
+    },
+    {
+      "id": "ewallet-gopay",
+      "name": "GoPay / OVO / DANA",
+      "group": "E-Wallet",
+      "description": "Bayar cepat lintas banyak toko dengan saldo dompet digital",
+      "processingNote": "Konfirmasi dalam detik"
+    }
+  ]
+}

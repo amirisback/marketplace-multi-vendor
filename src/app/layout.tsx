@@ -1,8 +1,10 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { getCurrentLocale, getCurrentDictionary } from "@/lib/i18n-server";
+import { getCurrentDictionary } from "@/lib/i18n-server";
 import { generatePageSeo, generateOrganizationJsonLd } from "@/lib/seo";
 import { ThemeProvider } from "./providers";
+import { SiteHeader } from "./_components/site-header";
+import { SiteFooter } from "./_components/site-footer";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -37,8 +39,8 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#09090b" },
+    { media: "(prefers-color-scheme: light)", color: "#047857" },
+    { media: "(prefers-color-scheme: dark)", color: "#090d0c" },
   ],
   width: "device-width",
   initialScale: 1,
@@ -50,7 +52,7 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const locale = await getCurrentLocale();
+  const { locale, dict } = await getCurrentDictionary();
   const organizationJsonLd = generateOrganizationJsonLd();
 
   return (
@@ -68,14 +70,39 @@ export default async function RootLayout({
           }}
         />
       </head>
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col bg-background text-foreground">
         <ThemeProvider
           attribute="class"
           defaultTheme="system"
           enableSystem
           disableTransitionOnChange
         >
-          {children}
+          <SiteHeader
+            labels={{
+              appName: dict.common.appName,
+              home: dict.nav.home,
+              products: dict.nav.products,
+              stores: dict.nav.stores,
+              cart: dict.nav.cart,
+              sellerCenter: dict.nav.sellerCenter,
+              searchPlaceholder: dict.nav.searchPlaceholder,
+            }}
+          />
+          <div className="flex flex-1 flex-col">{children}</div>
+          <SiteFooter
+            labels={{
+              copyright: dict.footer.copyright,
+              buyerTitle: dict.footer.buyerTitle,
+              sellerTitle: dict.footer.sellerTitle,
+              ecosystemTitle: dict.footer.ecosystemTitle,
+              escrowNote: dict.footer.escrowNote,
+              products: dict.nav.products,
+              stores: dict.nav.stores,
+              cart: dict.nav.cart,
+              checkout: dict.marketplace.checkoutPageTitle,
+              sellerCenter: dict.nav.sellerCenter,
+            }}
+          />
         </ThemeProvider>
       </body>
     </html>

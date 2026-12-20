@@ -1,0 +1,42 @@
+[
+  {
+    "id": "jne-reg",
+    "name": "JNE Reguler",
+    "service": "REG",
+    "etaDays": "2-4 hari",
+    "baseRatePerKg": 18000,
+    "badge": "Populer"
+  },
+  {
+    "id": "sicepat-best",
+    "name": "SiCepat BEST",
+    "service": "BEST",
+    "etaDays": "1-2 hari",
+    "baseRatePerKg": 26000,
+    "badge": "Cepat"
+  },
+  {
+    "id": "anteraja-reg",
+    "name": "AnterAja Reguler",
+    "service": "REG",
+    "etaDays": "2-3 hari",
+    "baseRatePerKg": 16500,
+    "badge": "Hemat"
+  },
+  {
+    "id": "jnt-express",
+    "name": "J&T Express",
+    "service": "EZ",
+    "etaDays": "2-4 hari",
+    "baseRatePerKg": 19000,
+    "badge": "Stabil"
+  },
+  {
+    "id": "pos-kilat",
+    "name": "Pos Kilat Khusus",
+    "service": "PKH",
+    "etaDays": "3-5 hari",
+    "baseRatePerKg": 15000,
+    "badge": "Jangkauan Luas"
+  }
+]
