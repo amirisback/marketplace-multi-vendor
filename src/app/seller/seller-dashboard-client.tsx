@@ -181,8 +181,8 @@ export function SellerDashboardClient() {
           ? numericWeight
           : 300,
       image: isCulinary
-        ? "/images/prod-custom-culinary.svg"
-        : "/images/prod-custom-craft.svg",
+        ? "/images/prod-custom-culinary.webp"
+        : "/images/prod-custom-craft.webp",
       summary:
         summary.trim() ||
         `Produk terbaru dari ${activeStore.name}, dikurasi langsung untuk ekosistem PasarKarya Nusantara.`,

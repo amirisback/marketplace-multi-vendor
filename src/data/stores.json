@@ -15,7 +15,7 @@
     "responseRate": 98,
     "monogram": "TS",
     "brandColor": "#9a3412",
-    "banner": "/images/store-tenun-ntt.svg",
+    "banner": "/images/store-tenun-ntt.webp",
     "courierIds": ["jne-reg", "sicepat-best", "pos-kilat"]
   },
   {
@@ -34,7 +34,7 @@
     "responseRate": 96,
     "monogram": "GK",
     "brandColor": "#c2410c",
-    "banner": "/images/store-gerabah-kasongan.svg",
+    "banner": "/images/store-gerabah-kasongan.webp",
     "courierIds": ["jne-reg", "anteraja-reg", "jnt-express"]
   },
   {
@@ -53,7 +53,7 @@
     "responseRate": 99,
     "monogram": "KG",
     "brandColor": "#047857",
-    "banner": "/images/store-kopi-gayo.svg",
+    "banner": "/images/store-kopi-gayo.webp",
     "courierIds": ["jne-reg", "sicepat-best", "jnt-express", "pos-kilat"]
   },
   {
@@ -72,7 +72,7 @@
     "responseRate": 95,
     "monogram": "AL",
     "brandColor": "#b45309",
-    "banner": "/images/store-anyaman-lombok.svg",
+    "banner": "/images/store-anyaman-lombok.webp",
     "courierIds": ["jne-reg", "anteraja-reg", "pos-kilat"]
   },
   {
@@ -91,7 +91,7 @@
     "responseRate": 97,
     "monogram": "BL",
     "brandColor": "#4338ca",
-    "banner": "/images/store-batik-laweyan.svg",
+    "banner": "/images/store-batik-laweyan.webp",
     "courierIds": ["jne-reg", "sicepat-best", "anteraja-reg", "jnt-express"]
   },
   {
@@ -110,7 +110,7 @@
     "responseRate": 94,
     "monogram": "RM",
     "brandColor": "#0f766e",
-    "banner": "/images/store-rempah-maluku.svg",
+    "banner": "/images/store-rempah-maluku.webp",
     "courierIds": ["jne-reg", "pos-kilat", "sicepat-best"]
   }
 ]

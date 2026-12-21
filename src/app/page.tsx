@@ -113,7 +113,7 @@ export default async function HomePage() {
           <div className="lg:col-span-6">
             <div className="relative overflow-hidden rounded-3xl border border-border bg-card shadow-lg">
               <Image
-                src="/images/hero-marketplace.svg"
+                src="/images/hero-marketplace.webp"
                 alt="Visualisasi ekosistem multi-vendor PasarKarya Nusantara dengan escrow terpusat"
                 width={800}
                 height={520}
